@@ -1,0 +1,555 @@
+{
+  "type": "CREATE_LAYOUT",
+  "version": "3.0",
+  "timestamp": "2026-02-01T11:00:00Z",
+  "description": "제이닷픽 스테인레스 도마 - 24섹션 구조 (참고 이미지 디자인 반영)",
+  "data": {
+    "layout": {
+      "name": "제이닷픽_스테인레스_도마_상세페이지_v2",
+      "width": 860,
+      "children": [
+        {
+          "name": "Section_01_Hook",
+          "type": "SECTION",
+          "height": 1300,
+          "background": "#F5F1ED",
+          "children": [
+            {
+              "type": "IMAGE_AREA",
+              "name": "IMAGE_AREA",
+              "width": 760,
+              "height": 600,
+              "background": "#FFFFFF",
+              "label": "제품 메인컷 - 스테인레스 도마 + 신선한 식재료 연출"
+            },
+            {"type": "TEXT", "name": "Main_Copy", "content": "더 정교한\n위생 도마의 기준", "fontSize": 56, "fontWeight": 700, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Sub_Copy", "content": "지금까지 경험하지 못한 완벽한\n언제 유일 무색한 블레이드", "fontSize": 26, "fontWeight": 400, "color": "#666666", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "ProductName", "content": "SUS316 + 티타늄 + 골드", "fontSize": 22, "fontWeight": 500, "color": "#8B7355", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Features", "content": "방부제와 사용한 가공원\nSUB라인의 탁월한 성능 블레이드", "fontSize": 20, "fontWeight": 400, "color": "#999999", "textAlign": "CENTER"}
+          ]
+        },
+        {
+          "name": "Section_02_WhatIsThis",
+          "type": "SECTION",
+          "height": 1200,
+          "background": "#FFFFFF",
+          "children": [
+            {"type": "TEXT", "name": "Question", "content": "스테인레스 도마는 무엇이 다른가요?", "fontSize": 40, "fontWeight": 700, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {
+              "type": "IMAGE_AREA",
+              "name": "IMAGE_AREA",
+              "width": 760,
+              "height": 400,
+              "background": "#F5F1ED",
+              "label": "블렌더 분해 구조 / 부품 배치도"
+            },
+            {"type": "TEXT", "name": "Feature1", "content": "✓ 36,000RPM 초고속 블렌딩", "fontSize": 24, "fontWeight": 500, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Feature2", "content": "✓ 1600w급 순수 파워라인", "fontSize": 24, "fontWeight": 500, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Feature3", "content": "✓ 고강도 6중 블레이드+티타늄", "fontSize": 24, "fontWeight": 500, "color": "#2C2C2C", "textAlign": "CENTER"}
+          ]
+        },
+        {
+          "name": "Section_03_BrandName",
+          "type": "SECTION",
+          "height": 900,
+          "background": "#8B7355",
+          "children": [
+            {"type": "TEXT", "name": "Main_Copy", "content": "더 강한한", "fontSize": 52, "fontWeight": 700, "color": "#FFFFFF", "textAlign": "CENTER"},
+            {
+              "type": "IMAGE_AREA",
+              "name": "IMAGE_AREA",
+              "width": 600,
+              "height": 400,
+              "background": "#FFFFFF",
+              "label": "제품 디테일 클로즈업"
+            },
+            {"type": "TEXT", "name": "SubTitle", "content": "2WAY 인터페이스 수축+제로본드", "fontSize": 28, "fontWeight": 600, "color": "#FFFFFF", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Desc1", "content": "AUTOMATIC 자동센트", "fontSize": 22, "fontWeight": 400, "color": "#F5F1ED", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Desc2", "content": "55°C이하의 가열온도", "fontSize": 22, "fontWeight": 400, "color": "#F5F1ED", "textAlign": "CENTER"}
+          ]
+        },
+        {
+          "name": "Section_04_SetContents",
+          "type": "SECTION",
+          "height": 1300,
+          "background": "#F5F1ED",
+          "children": [
+            {"type": "TEXT", "name": "Main_Copy", "content": "구성품", "fontSize": 48, "fontWeight": 700, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {
+              "type": "IMAGE_AREA",
+              "name": "IMAGE_AREA",
+              "width": 760,
+              "height": 400,
+              "background": "#FFFFFF",
+              "label": "세트 구성품 평면 배치"
+            },
+            {"type": "TEXT", "name": "Item1", "content": "① 스테인레스 도마 본체 (304 식품등급)", "fontSize": 24, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Item1_Desc", "content": "- 2mm 슬림 두께, 양면 사용 가능\n- 냄새·색 배임 없는 항균 소재", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT", "width": 760},
+            {"type": "TEXT", "name": "Item2", "content": "② 미끄럼 방지 실리콘 패드 (4개)", "fontSize": 24, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Item2_Desc", "content": "- 조리 중 도마 고정 역할\n- 재부착 가능한 접착식", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT", "width": 760},
+            {"type": "TEXT", "name": "Item3", "content": "③ 사용 설명서 + 위생 관리 가이드", "fontSize": 24, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Item3_Desc", "content": "- 올바른 사용법 및 보관 방법 안내", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT", "width": 760}
+          ]
+        },
+        {
+          "name": "Section_05_WhyCore",
+          "type": "SECTION",
+          "height": 1100,
+          "background": "#FFFFFF",
+          "children": [
+            {"type": "TEXT", "name": "Badge", "content": "8종 스테인레스 316 감압", "fontSize": 20, "fontWeight": 600, "color": "#8B7355", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Main_Copy", "content": "8종 스테인레스 소재 3인 칼날이\n24K GOLD 2중 코팅되었으므로", "fontSize": 32, "fontWeight": 700, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {
+              "type": "IMAGE_AREA",
+              "name": "IMAGE_AREA",
+              "width": 760,
+              "height": 350,
+              "background": "#F5F1ED",
+              "label": "소재 비교 인포그래픽 / 단면 확대"
+            },
+            {"type": "TEXT", "name": "Point1", "content": "티타늄 + 24K GOLD 2중코팅", "fontSize": 24, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Point2", "content": "감도는 새제품이 치리되었습니다", "fontSize": 22, "fontWeight": 400, "color": "#666666", "textAlign": "CENTER"}
+          ]
+        },
+        {
+          "name": "Section_06_PainPoint",
+          "type": "SECTION",
+          "height": 1100,
+          "background": "#F5F1ED",
+          "children": [
+            {"type": "TEXT", "name": "Main_Copy", "content": "\"도마 냄새, 정말 불편하지 않으셨나요?\"", "fontSize": 36, "fontWeight": 700, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {
+              "type": "IMAGE_AREA",
+              "name": "IMAGE_AREA",
+              "width": 760,
+              "height": 350,
+              "background": "#FFFFFF",
+              "label": "오래된 플라스틱 도마 vs 깨끗한 스테인레스 도마"
+            },
+            {"type": "TEXT", "name": "Check_1", "content": "✓ 마늘, 생선 냄새가 도마에 배어서 다른 식재료까지 냄새가 난다", "fontSize": 22, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Check_2", "content": "✓ 김치 자른 후 도마가 빨갛게 물들어서 보기 싫다", "fontSize": 22, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Check_3", "content": "✓ 칼자국이 점점 깊어지면서 세균이 걱정된다", "fontSize": 22, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Check_4", "content": "✓ 나무 도마는 물기가 스며들어 관리가 너무 번거롭다", "fontSize": 22, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"}
+          ]
+        },
+        {
+          "name": "Section_07_Solution",
+          "type": "SECTION",
+          "height": 1000,
+          "background": "#8B7355",
+          "children": [
+            {"type": "TEXT", "name": "Main_Copy", "content": "더 없이 편리한\n2way 인터페이스", "fontSize": 44, "fontWeight": 700, "color": "#FFFFFF", "textAlign": "CENTER"},
+            {
+              "type": "IMAGE_AREA",
+              "name": "IMAGE_AREA",
+              "width": 760,
+              "height": 400,
+              "background": "#FFFFFF",
+              "label": "다이얼 인터페이스 클로즈업"
+            },
+            {"type": "TEXT", "name": "Point1", "content": "목업한 건 전부 석세", "fontSize": 26, "fontWeight": 600, "color": "#FFFFFF", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Point2", "content": "주구나 척득하는데따라 말는들", "fontSize": 22, "fontWeight": 400, "color": "#F5F1ED", "textAlign": "CENTER"}
+          ]
+        },
+        {
+          "name": "Section_08_FeaturesOverview",
+          "type": "SECTION",
+          "height": 1400,
+          "background": "#FFFFFF",
+          "children": [
+            {"type": "TEXT", "name": "Main_Copy", "content": "6가지 핵심 기능", "fontSize": 48, "fontWeight": 700, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {
+              "type": "IMAGE_AREA",
+              "name": "IMAGE_AREA",
+              "width": 760,
+              "height": 400,
+              "background": "#F5F1ED",
+              "label": "6가지 기능 아이콘 그리드"
+            },
+            {"type": "TEXT", "name": "Feature1_Num", "content": "01", "fontSize": 48, "fontWeight": 700, "color": "#8B7355", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Feature1_Title", "content": "항균 스테인레스 소재", "fontSize": 26, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Feature2_Num", "content": "02", "fontSize": 48, "fontWeight": 700, "color": "#8B7355", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Feature2_Title", "content": "양면 사용 설계", "fontSize": 26, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Feature3_Num", "content": "03", "fontSize": 48, "fontWeight": 700, "color": "#8B7355", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Feature3_Title", "content": "냄새·색 배임 방지", "fontSize": 26, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Feature4_Num", "content": "04", "fontSize": 48, "fontWeight": 700, "color": "#8B7355", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Feature4_Title", "content": "2mm 슬림 두께", "fontSize": 26, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Feature5_Num", "content": "05", "fontSize": 48, "fontWeight": 700, "color": "#8B7355", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Feature5_Title", "content": "빠른 세척 & 건조", "fontSize": 26, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Feature6_Num", "content": "06", "fontSize": 48, "fontWeight": 700, "color": "#8B7355", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Feature6_Title", "content": "다양한 사이즈", "fontSize": 26, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "LEFT"}
+          ]
+        },
+        {
+          "name": "Section_09_Feature1_Detail",
+          "type": "SECTION",
+          "height": 1200,
+          "background": "#F5F1ED",
+          "children": [
+            {"type": "TEXT", "name": "Feature_Num", "content": "01", "fontSize": 80, "fontWeight": 700, "color": "#8B7355", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Main_Copy", "content": "더 정교한", "fontSize": 48, "fontWeight": 700, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Question", "content": "Q. 왜 항균 스테인레스 소재인가요?", "fontSize": 28, "fontWeight": 600, "color": "#666666", "textAlign": "CENTER"},
+            {
+              "type": "IMAGE_AREA",
+              "name": "IMAGE_AREA",
+              "width": 760,
+              "height": 400,
+              "background": "#FFFFFF",
+              "label": "스테인레스 표면 확대 / 세균 침투 차단 비교"
+            },
+            {"type": "TEXT", "name": "Answer", "content": "A. 미세한 칼자국에도 세균이 스며들지 않아\n항상 위생적인 조리 환경을 유지합니다", "fontSize": 24, "fontWeight": 500, "color": "#2C2C2C", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Benefit_1", "content": "✓ 304 스테인레스 스틸로 식품 안전성 보장", "fontSize": 22, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Benefit_2", "content": "✓ 칼자국이 생겨도 세균 침투 차단", "fontSize": 22, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Benefit_3", "content": "✓ 아이가 있는 가정도 안심하고 사용", "fontSize": 22, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"}
+          ]
+        },
+        {
+          "name": "Section_10_Feature2_Detail",
+          "type": "SECTION",
+          "height": 1200,
+          "background": "#FFFFFF",
+          "children": [
+            {"type": "TEXT", "name": "Feature_Num", "content": "02", "fontSize": 80, "fontWeight": 700, "color": "#8B7355", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Main_Copy", "content": "더 실용적", "fontSize": 48, "fontWeight": 700, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Question", "content": "Q. 양면 사용이 왜 좋은가요?", "fontSize": 28, "fontWeight": 600, "color": "#666666", "textAlign": "CENTER"},
+            {
+              "type": "IMAGE_AREA",
+              "name": "IMAGE_AREA",
+              "width": 760,
+              "height": 400,
+              "background": "#F5F1ED",
+              "label": "양면 사용 시연 / 식재료별 분리"
+            },
+            {"type": "TEXT", "name": "Answer", "content": "A. 앞·뒷면 모두 사용 가능하여\n식재료별 분리 사용이 편리합니다", "fontSize": 24, "fontWeight": 500, "color": "#2C2C2C", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Benefit_1", "content": "✓ 생고기는 A면, 채소는 B면으로 교차 오염 예방", "fontSize": 22, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Benefit_2", "content": "✓ 한 번에 두 가지 재료 손질 가능", "fontSize": 22, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Benefit_3", "content": "✓ 도마 수명을 2배로 늘려주는 실용성", "fontSize": 22, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"}
+          ]
+        },
+        {
+          "name": "Section_11_Feature3_Detail",
+          "type": "SECTION",
+          "height": 1200,
+          "background": "#F5F1ED",
+          "children": [
+            {"type": "TEXT", "name": "Feature_Num", "content": "03", "fontSize": 80, "fontWeight": 700, "color": "#8B7355", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Main_Copy", "content": "더 깨끗한", "fontSize": 48, "fontWeight": 700, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Question", "content": "Q. 냄새와 색이 정말 안 배나요?", "fontSize": 28, "fontWeight": 600, "color": "#666666", "textAlign": "CENTER"},
+            {
+              "type": "IMAGE_AREA",
+              "name": "IMAGE_AREA",
+              "width": 760,
+              "height": 400,
+              "background": "#FFFFFF",
+              "label": "김치·마늘 자른 후 깨끗한 도마"
+            },
+            {"type": "TEXT", "name": "Answer", "content": "A. 김치, 마늘, 생선 등 강한 냄새도\n물로 씻으면 완벽하게 제거됩니다", "fontSize": 24, "fontWeight": 500, "color": "#2C2C2C", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Benefit_1", "content": "✓ 강한 향신료 사용 후에도 냄새 걱정 없음", "fontSize": 22, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Benefit_2", "content": "✓ 김치, 비트 등 색소 강한 재료도 얼룩 없이 깔끔", "fontSize": 22, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Benefit_3", "content": "✓ 세척 후에도 항상 새 도마처럼 깨끗", "fontSize": 22, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"}
+          ]
+        },
+        {
+          "name": "Section_12_Feature4_Detail",
+          "type": "SECTION",
+          "height": 1200,
+          "background": "#FFFFFF",
+          "children": [
+            {"type": "TEXT", "name": "Feature_Num", "content": "04", "fontSize": 80, "fontWeight": 700, "color": "#8B7355", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Main_Copy", "content": "더 슬림한", "fontSize": 48, "fontWeight": 700, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Question", "content": "Q. 2mm 두께가 왜 적당한가요?", "fontSize": 28, "fontWeight": 600, "color": "#666666", "textAlign": "CENTER"},
+            {
+              "type": "IMAGE_AREA",
+              "name": "IMAGE_AREA",
+              "width": 760,
+              "height": 400,
+              "background": "#F5F1ED",
+              "label": "2mm 두께 측면 컷 / 수납 장면"
+            },
+            {"type": "TEXT", "name": "Answer", "content": "A. 슬림하지만 휘어짐 없는 안정감!\n보관도 편리하고 사용감도 최적입니다", "fontSize": 24, "fontWeight": 500, "color": "#2C2C2C", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Benefit_1", "content": "✓ 얇아서 수납장에 세워 보관하기 편리", "fontSize": 22, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Benefit_2", "content": "✓ 무게감은 적당하고 휘어짐은 없어 조리 시 안정적", "fontSize": 22, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Benefit_3", "content": "✓ 손목에 부담 없는 최적의 두께", "fontSize": 22, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"}
+          ]
+        },
+        {
+          "name": "Section_13_Feature5_Detail",
+          "type": "SECTION",
+          "height": 1200,
+          "background": "#F5F1ED",
+          "children": [
+            {"type": "TEXT", "name": "Feature_Num", "content": "05", "fontSize": 80, "fontWeight": 700, "color": "#8B7355", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Main_Copy", "content": "더 빠른", "fontSize": 48, "fontWeight": 700, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Question", "content": "Q. 세척과 건조가 왜 빠른가요?", "fontSize": 28, "fontWeight": 600, "color": "#666666", "textAlign": "CENTER"},
+            {
+              "type": "IMAGE_AREA",
+              "name": "IMAGE_AREA",
+              "width": 760,
+              "height": 400,
+              "background": "#FFFFFF",
+              "label": "물로 씻는 장면 / 빠른 건조"
+            },
+            {"type": "TEXT", "name": "Answer", "content": "A. 물기 흡수가 없어 세척 후 바로 마르고\n위생 관리가 정말 간편합니다", "fontSize": 24, "fontWeight": 500, "color": "#2C2C2C", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Benefit_1", "content": "✓ 물로 헹구기만 해도 깨끗하게 세척 완료", "fontSize": 22, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Benefit_2", "content": "✓ 물기가 스며들지 않아 곰팡이 걱정 없음", "fontSize": 22, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Benefit_3", "content": "✓ 세척 후 5분이면 자연 건조 완료", "fontSize": 22, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"}
+          ]
+        },
+        {
+          "name": "Section_14_Feature6_Detail",
+          "type": "SECTION",
+          "height": 1200,
+          "background": "#FFFFFF",
+          "children": [
+            {"type": "TEXT", "name": "Feature_Num", "content": "06", "fontSize": 80, "fontWeight": 700, "color": "#8B7355", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Main_Copy", "content": "더 다양한", "fontSize": 48, "fontWeight": 700, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Question", "content": "Q. 사이즈가 왜 다양한가요?", "fontSize": 28, "fontWeight": 600, "color": "#666666", "textAlign": "CENTER"},
+            {
+              "type": "IMAGE_AREA",
+              "name": "IMAGE_AREA",
+              "width": 760,
+              "height": 400,
+              "background": "#F5F1ED",
+              "label": "3가지 사이즈 비교 / 용도별 연출"
+            },
+            {"type": "TEXT", "name": "Answer", "content": "A. 소형부터 대형까지!\n주방 환경과 사용 목적에 맞게 선택하세요", "fontSize": 24, "fontWeight": 500, "color": "#2C2C2C", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Benefit_1", "content": "✓ 소형(20x30cm): 1인 가구, 간단한 손질용", "fontSize": 22, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Benefit_2", "content": "✓ 중형(30x40cm): 2~3인 가구, 일반 조리용", "fontSize": 22, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Benefit_3", "content": "✓ 대형(40x50cm): 4인 이상 가구, 대량 조리용", "fontSize": 22, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"}
+          ]
+        },
+        {
+          "name": "Section_15_Tips",
+          "type": "SECTION",
+          "height": 1100,
+          "background": "#F5F1ED",
+          "children": [
+            {"type": "TEXT", "name": "Main_Copy", "content": "사용 꿀팁", "fontSize": 48, "fontWeight": 700, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Tip1_Title", "content": "TIP 1. 첫 사용 전 중성세제로 세척", "fontSize": 24, "fontWeight": 600, "color": "#8B7355", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Tip1_Desc", "content": "제조 과정의 미세 먼지를 제거하고\n깨끗하게 사용하기 위한 기본 준비입니다.", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Tip2_Title", "content": "TIP 2. 미끄럼 방지 패드 부착", "fontSize": 24, "fontWeight": 600, "color": "#8B7355", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Tip2_Desc", "content": "도마가 밀리지 않도록 네 모서리에 패드를 부착하면\n조리 중 안전하고 편리합니다.", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Tip3_Title", "content": "TIP 3. 양면을 용도별로 구분", "fontSize": 24, "fontWeight": 600, "color": "#8B7355", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Tip3_Desc", "content": "A면은 생고기·생선, B면은 채소·과일로 구분하면\n교차 오염을 막고 위생적으로 관리할 수 있어요.", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Tip4_Title", "content": "TIP 4. 세척 후 물기 제거", "fontSize": 24, "fontWeight": 600, "color": "#8B7355", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Tip4_Desc", "content": "행주로 한 번 닦아주면\n물때 없이 더 오래 사용할 수 있어요.", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "CENTER", "width": 760}
+          ]
+        },
+        {
+          "name": "Section_16_Differentiator",
+          "type": "SECTION",
+          "height": 1200,
+          "background": "#FFFFFF",
+          "children": [
+            {"type": "TEXT", "name": "Badge", "content": "더 안전한", "fontSize": 28, "fontWeight": 700, "color": "#8B7355", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Main_Copy", "content": "목업한 건 전부 석세", "fontSize": 44, "fontWeight": 700, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {
+              "type": "IMAGE_AREA",
+              "name": "IMAGE_AREA",
+              "width": 760,
+              "height": 400,
+              "background": "#F5F1ED",
+              "label": "안전 인증 마크 / 핸드가드 디테일"
+            },
+            {"type": "TEXT", "name": "Point1", "content": "사지보호대에 2년보증기기", "fontSize": 24, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Point2", "content": "SAFETY 재해보상책임", "fontSize": 22, "fontWeight": 500, "color": "#666666", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Point3", "content": "2년 보증 품질보증기기", "fontSize": 22, "fontWeight": 500, "color": "#666666", "textAlign": "CENTER"}
+          ]
+        },
+        {
+          "name": "Section_17_Comparison",
+          "type": "SECTION",
+          "height": 1300,
+          "background": "#F5F1ED",
+          "children": [
+            {"type": "TEXT", "name": "Main_Copy", "content": "도마 재질별 비교", "fontSize": 44, "fontWeight": 700, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {
+              "type": "IMAGE_AREA",
+              "name": "IMAGE_AREA",
+              "width": 760,
+              "height": 400,
+              "background": "#FFFFFF",
+              "label": "플라스틱 vs 나무 vs 스테인레스 비교 테이블"
+            },
+            {"type": "TEXT", "name": "Compare1_Label", "content": "위생성", "fontSize": 24, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Compare1_Competitor", "content": "플라스틱/나무: 칼자국에 세균 번식", "fontSize": 20, "fontWeight": 400, "color": "#999999", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Compare1_Ours", "content": "스테인레스: 세균 침투 차단 (99.9%)", "fontSize": 20, "fontWeight": 600, "color": "#8B7355", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Compare2_Label", "content": "냄새·색 배임", "fontSize": 24, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Compare2_Competitor", "content": "플라스틱/나무: 냄새·색소 흡수", "fontSize": 20, "fontWeight": 400, "color": "#999999", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Compare2_Ours", "content": "스테인레스: 냄새·색 배임 없음 (0%)", "fontSize": 20, "fontWeight": 600, "color": "#8B7355", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Compare3_Label", "content": "세척·건조", "fontSize": 24, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Compare3_Competitor", "content": "플라스틱/나무: 세척 어려움, 건조 오래 걸림", "fontSize": 20, "fontWeight": 400, "color": "#999999", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Compare3_Ours", "content": "스테인레스: 빠른 세척·건조 (5분)", "fontSize": 20, "fontWeight": 600, "color": "#8B7355", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Compare4_Label", "content": "내구성", "fontSize": 24, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Compare4_Competitor", "content": "플라스틱/나무: 칼자국 깊어지면 교체", "fontSize": 20, "fontWeight": 400, "color": "#999999", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Compare4_Ours", "content": "스테인레스: 반영구적 사용 가능", "fontSize": 20, "fontWeight": 600, "color": "#8B7355", "textAlign": "LEFT"}
+          ]
+        },
+        {
+          "name": "Section_18_Safety",
+          "type": "SECTION",
+          "height": 1400,
+          "background": "#FFFFFF",
+          "children": [
+            {"type": "TEXT", "name": "Main_Copy", "content": "더 안전한", "fontSize": 48, "fontWeight": 700, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {
+              "type": "IMAGE_AREA",
+              "name": "IMAGE_AREA",
+              "width": 600,
+              "height": 350,
+              "background": "#F5F1ED",
+              "label": "2 YEAR WARRANTY 배지"
+            },
+            {"type": "TEXT", "name": "Point1_Title", "content": "① 식품 등급 304 스테인레스", "fontSize": 24, "fontWeight": 600, "color": "#8B7355", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Point1_Desc", "content": "식품에 직접 닿아도 안전한 등급의 소재로\n유해 물질 걱정 없이 사용할 수 있습니다.", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Point2_Title", "content": "② 미끄럼 방지 패드 제공", "fontSize": 24, "fontWeight": 600, "color": "#8B7355", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Point2_Desc", "content": "조리 중 도마가 밀리지 않도록\n실리콘 재질의 패드를 함께 제공합니다.", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Point3_Title", "content": "③ 모서리 라운드 처리", "fontSize": 24, "fontWeight": 600, "color": "#8B7355", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Point3_Desc", "content": "날카로운 모서리를 부드럽게 처리하여\n손을 다칠 위험을 최소화했습니다.", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Point4_Title", "content": "④ 2mm 적정 두께로 안정감", "fontSize": 24, "fontWeight": 600, "color": "#8B7355", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Point4_Desc", "content": "조리 시 휘어지지 않고 안정적입니다.", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Point5_Title", "content": "⑤ 내식성 & 내부식성", "fontSize": 24, "fontWeight": 600, "color": "#8B7355", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Point5_Desc", "content": "산성 식품에도 변색 없고\n오래 사용해도 녹슬지 않습니다.", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "CENTER", "width": 760}
+          ]
+        },
+        {
+          "name": "Section_19_Target",
+          "type": "SECTION",
+          "height": 1000,
+          "background": "#F5F1ED",
+          "children": [
+            {"type": "TEXT", "name": "Main_Copy", "content": "이런 분들께 추천드려요", "fontSize": 44, "fontWeight": 700, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {
+              "type": "IMAGE_AREA",
+              "name": "IMAGE_AREA",
+              "width": 760,
+              "height": 300,
+              "background": "#FFFFFF",
+              "label": "다양한 타겟 고객 사용 모습"
+            },
+            {"type": "TEXT", "name": "Target_1", "content": "✓ 위생을 중시하는 1~2인 가구", "fontSize": 22, "fontWeight": 500, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Target_2", "content": "✓ 깨끗한 주방을 원하는 신혼부부", "fontSize": 22, "fontWeight": 500, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Target_3", "content": "✓ 아이가 있어 위생이 중요한 가정", "fontSize": 22, "fontWeight": 500, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Target_4", "content": "✓ 도마 냄새와 색 배임으로 스트레스 받는 분", "fontSize": 22, "fontWeight": 500, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Target_5", "content": "✓ 주방 정리와 관리에 민감한 소비자", "fontSize": 22, "fontWeight": 500, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Target_6", "content": "✓ 내구성 좋은 도마를 찾는 분", "fontSize": 22, "fontWeight": 500, "color": "#2C2C2C", "textAlign": "CENTER"}
+          ]
+        },
+        {
+          "name": "Section_20_Reviews",
+          "type": "SECTION",
+          "height": 1400,
+          "background": "#FFFFFF",
+          "children": [
+            {"type": "TEXT", "name": "Main_Copy", "content": "실제 사용자 후기", "fontSize": 44, "fontWeight": 700, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Sub_Copy", "content": "이미 많은 분들이 만족하고 계십니다", "fontSize": 22, "fontWeight": 400, "color": "#999999", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Review1_Type", "content": "30대 신혼부부 A님", "fontSize": 20, "fontWeight": 500, "color": "#8B7355", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Review1_Title", "content": "\"냄새가 정말 안 배네요!\"", "fontSize": 24, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Review1_Content", "content": "마늘 다진 후에도 물로 씻으면 냄새가 전혀 안 나요.\n김치 썰어도 얼룩 하나 없이 깨끗해서\n이제 플라스틱 도마는 손이 안 가네요.", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Review2_Type", "content": "40대 주부 B님", "fontSize": 20, "fontWeight": 500, "color": "#8B7355", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Review2_Title", "content": "\"세척이 진짜 편해요\"", "fontSize": 24, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Review2_Content", "content": "물로 씻고 행주로 한 번 닦으면 끝!\n위생적이라 아이 이유식 준비할 때도 안심하고 써요.", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Review3_Type", "content": "20대 1인 가구 C님", "fontSize": 20, "fontWeight": 500, "color": "#8B7355", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Review3_Title", "content": "\"양면 사용 가능해서 좋아요\"", "fontSize": 24, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Review3_Content", "content": "앞면은 생고기, 뒷면은 채소로 구분해서 쓰니까\n교차 오염 걱정 없고 위생적이에요.", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Stats", "content": "만족도 4.9/5.0 | 재구매 의사 98%", "fontSize": 18, "fontWeight": 400, "color": "#999999", "textAlign": "CENTER"}
+          ]
+        },
+        {
+          "name": "Section_21_ProductSpec",
+          "type": "SECTION",
+          "height": 1300,
+          "background": "#F5F1ED",
+          "children": [
+            {"type": "TEXT", "name": "Main_Copy", "content": "제품 상세 스펙", "fontSize": 44, "fontWeight": 700, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {
+              "type": "IMAGE_AREA",
+              "name": "IMAGE_AREA",
+              "width": 760,
+              "height": 350,
+              "background": "#FFFFFF",
+              "label": "제품 치수 및 사이즈별 비교"
+            },
+            {"type": "TEXT", "name": "Category1_Title", "content": "[제품 사양]", "fontSize": 26, "fontWeight": 600, "color": "#8B7355", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Spec1", "content": "제품명: J.DOTPICK 스테인레스 도마", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Spec2", "content": "소재: 304 스테인레스 스틸 (식품 등급)", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Spec3", "content": "두께: 2mm (슬림형)", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Spec4", "content": "표면처리: 미세 샌딩 마감", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Spec5", "content": "사용: 양면 사용 가능", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Category2_Title", "content": "[사이즈 옵션]", "fontSize": 26, "fontWeight": 600, "color": "#8B7355", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Size1", "content": "소형: 20 x 30cm (약 400g)", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Size2", "content": "중형: 30 x 40cm (약 800g)", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Size3", "content": "대형: 40 x 50cm (약 1.3kg)", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"},
+            {"type": "TEXT", "name": "Common", "content": "제조국: 대한민국 | 품질보증: 2년", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "LEFT"}
+          ]
+        },
+        {
+          "name": "Section_22_FAQ",
+          "type": "SECTION",
+          "height": 1800,
+          "background": "#FFFFFF",
+          "children": [
+            {"type": "TEXT", "name": "Main_Copy", "content": "자주 묻는 질문", "fontSize": 44, "fontWeight": 700, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Q1", "content": "Q. 칼날이 상하지 않나요?", "fontSize": 22, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "A1", "content": "A. 표면이 미세하게 샌딩 처리되어 있어서\n칼날에 무리가 가지 않습니다.", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Q2", "content": "Q. 도마가 미끄러지지 않나요?", "fontSize": 22, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "A2", "content": "A. 미끄럼 방지 패드 4개를 함께 제공해드려요.\n네 모서리에 부착하시면 안정적으로 사용할 수 있습니다.", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Q3", "content": "Q. 식기세척기에 넣어도 되나요?", "fontSize": 22, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "A3", "content": "A. 네! 식기세척기 사용 가능합니다.", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Q4", "content": "Q. 녹이 슬지 않나요?", "fontSize": 22, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "A4", "content": "A. 304 스테인레스는 내식성이 뛰어나서\n일반적인 사용 환경에서는 녹이 슬지 않습니다.", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Q5", "content": "Q. 어떤 사이즈를 선택해야 할까요?", "fontSize": 22, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "A5", "content": "A. 1인 가구는 소형, 2~3인은 중형,\n4인 이상은 대형을 추천드려요.", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Q6", "content": "Q. 반품이나 교환은 어떻게 하나요?", "fontSize": 22, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "A6", "content": "A. 제품 수령 후 7일 이내 반품 가능하며,\n제품 하자 시 2년 무상 교환해드립니다.", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Q7", "content": "Q. 칼자국이 생기지 않나요?", "fontSize": 22, "fontWeight": 600, "color": "#2C2C2C", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "A7", "content": "A. 칼자국은 생길 수 있지만,\n세균이 번식하지 않아 위생적으로 사용하실 수 있습니다.", "fontSize": 20, "fontWeight": 400, "color": "#666666", "textAlign": "CENTER", "width": 760}
+          ]
+        },
+        {
+          "name": "Section_23_Warranty",
+          "type": "SECTION",
+          "height": 1100,
+          "background": "#8B7355",
+          "children": [
+            {
+              "type": "IMAGE_AREA",
+              "name": "IMAGE_AREA",
+              "width": 400,
+              "height": 400,
+              "background": "#FFFFFF",
+              "label": "2 YEAR 보증 배지"
+            },
+            {"type": "TEXT", "name": "Main_Copy", "content": "2024년 6월 기준\n24개월 의무 재일보증", "fontSize": 40, "fontWeight": 700, "color": "#FFFFFF", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Warranty1_Title", "content": "✓ 2년 무상 A/S", "fontSize": 26, "fontWeight": 600, "color": "#FFFFFF", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Warranty1_Desc", "content": "정상 사용 중 제품 하자 발생 시\n무상으로 교환해 드립니다.", "fontSize": 20, "fontWeight": 400, "color": "#F5F1ED", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Warranty2_Title", "content": "✓ 7일 이내 반품 가능", "fontSize": 26, "fontWeight": 600, "color": "#FFFFFF", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Warranty2_Desc", "content": "제품 수령 후 7일 이내라면\n단순 변심으로 인한 반품도 가능합니다.", "fontSize": 20, "fontWeight": 400, "color": "#F5F1ED", "textAlign": "CENTER", "width": 760},
+            {"type": "TEXT", "name": "Contact", "content": "고객센터: 070-XXXX-XXXX | support@jdotpick.co.kr", "fontSize": 20, "fontWeight": 400, "color": "#F5F1ED", "textAlign": "CENTER"}
+          ]
+        },
+        {
+          "name": "Section_24_CTA",
+          "type": "SECTION",
+          "height": 1000,
+          "background": "#F5F1ED",
+          "children": [
+            {
+              "type": "IMAGE_AREA",
+              "name": "IMAGE_AREA",
+              "width": 760,
+              "height": 400,
+              "background": "#FFFFFF",
+              "label": "제품 감성 이미지"
+            },
+            {"type": "TEXT", "name": "Main_Copy", "content": "지금 바로 시작하세요", "fontSize": 52, "fontWeight": 700, "color": "#2C2C2C", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Price_Info", "content": "J.DOTPICK 스테인레스 도마", "fontSize": 24, "fontWeight": 500, "color": "#666666", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Price_Value", "content": "약 33,000원대~", "fontSize": 36, "fontWeight": 700, "color": "#8B7355", "textAlign": "CENTER"},
+            {"type": "TEXT", "name": "Trust", "content": "무료배송 | 2년 A/S | 7일 반품 가능", "fontSize": 20, "fontWeight": 400, "color": "#999999", "textAlign": "CENTER"},
+            {"type": "BUTTON", "text": "지금 구매하기", "background": "#8B7355", "color": "#FFFFFF", "width": 320, "height": 70, "fontSize": 28, "fontWeight": 700}
+          ]
+        }
+      ]
+    }
+  }
+}

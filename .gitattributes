@@ -1,0 +1,6 @@
+# Ensure all text files are UTF-8 and use LF line endings
+* text=auto eol=lf
+*.md text
+*.json text
+*.js text
+*.html text
